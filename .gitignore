@@ -9,9 +9,6 @@ venv/
 .venv/
 *.egg-info/
 
-# Output files (runs regenerated locally)
-runs/*.csv
-
 # OS
 .DS_Store
 Thumbs.db
